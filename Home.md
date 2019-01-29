@@ -2,14 +2,6 @@
 
 ### [1. 개발 환경](https://github.com/tjdcks12/KakaogamesOfficialHomepage/wiki/1.-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
 
-1-1. 스프링 버전 정보 <br>
-1-2. 자바 버전 <br>
-1-3. DB 버전 <br>
-1-4. ORM <br>
-1-5. 빌드 도구 <br>
-1-6. 템플릿 언어 <br>
-1-7. 배포 <br>
-
 ### [2. 인프라 환경](https://github.com/tjdcks12/KakaogamesOfficialHomepage/wiki/2.-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%99%98%EA%B2%BD)
 2-1. 인프라 다이어그램 <br>
 2-2. DB 구성 <br>
