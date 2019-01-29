@@ -18,9 +18,9 @@
 
 ### [4. 기술](https://github.com/tjdcks12/kakaogamesAuditSystem/wiki/4.-%EA%B8%B0%EC%88%A0)
 4-1. Thymeleaf <br>
--- 타임리프 레이아웃
--- xss
-4-2. Code Table
+-- 타임리프 레이아웃 <br>
+-- xss <br>
+4-2. Code Table <br>
 4-2. Spring Security <br>
 4-3. AOP <br>
 4-4. JPA <br>
