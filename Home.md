@@ -8,11 +8,12 @@
 
 ### [3. 기능](https://github.com/tjdcks12/KakaogamesOfficialHomepage/wiki/3.-%EA%B8%B0%EB%8A%A5)
 3-1. 권한 관리 <br>
-3-1. 권한 관리 기능 <br>
-3-1. 권한 관리 기능 <br>
-3-1. 권한 관리 기능 <br>
-3-1. 권한 관리 기능 <br>
-3-1. 권한 관리 기능 <br>
+3-1. 공지사항 <br>
+3-1. 등급분류 신청 <br>
+3-1. 내용수정 <br>
+3-1. 사후관리 <br>
+3-1. 문의<br>
+3-1. 개인정보 <br>
 
 ### [4. 기술](https://github.com/tjdcks12/KakaogamesOfficialHomepage/wiki/4.-%EA%B8%B0%EC%88%A0)
 4-1. Thymeleaf <br>
@@ -29,5 +30,6 @@
 4-8. 파일시스템 심볼릭링크? (동기화되는것)
 
 ### [5. 이슈](https://github.com/tjdcks12/KakaogamesOfficialHomepage/wiki/5.-%EC%9D%B4%EC%8A%88)
-5-1. ELB 붙었을때 세션사용시 세션 유지 문제 (Sticky session OR cookie) <br>
+5-1. ELB 붙었을때 스프링시큐리티 세션 유지 문제 (Sticky session OR cookie) <br>
 5-2. JPA n+1 <br>
+5-2. Recursive Refference
