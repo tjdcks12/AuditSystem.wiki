@@ -7,8 +7,6 @@
 ### [1. 개발 환경](https://github.com/tjdcks12/kakaogamesAuditSystem/wiki/1.-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
 
 ### [2. 인프라 환경](https://github.com/tjdcks12/kakaogamesAuditSystem/wiki/2.-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%99%98%EA%B2%BD)
-2-1. 인프라 다이어그램 <br>
-2-2. DB 구성 <br>
 
 ### [3. 기능](https://github.com/tjdcks12/kakaogamesAuditSystem/wiki/3.-%EA%B8%B0%EB%8A%A5)
 3-1. 권한 관리 <br>
