@@ -16,3 +16,4 @@
 5-1. ELB 붙었을때 스프링시큐리티 세션 유지 문제 (Sticky session OR cookie) <br>
 5-2. JPA n+1 <br>
 5-3. JPA 순환참조
+5-4. 외래키 관계설정 없앨시 JPA 사용
