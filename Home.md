@@ -13,8 +13,3 @@
 ### [4. 기술](https://github.com/tjdcks12/kakaogamesAuditSystem/wiki/4.-%EA%B8%B0%EC%88%A0)
 
 ### [5. 이슈](https://github.com/tjdcks12/kakaogamesAuditSystem/wiki/5.-%EC%9D%B4%EC%8A%88)
-5-1. ELB 붙었을때 스프링시큐리티 세션 유지 문제 (Sticky session OR cookie) <br>
-5-2. JPA n+1 <br>
-5-3. JPA 순환참조 <br>
-5-4. 외래키 관계설정 없앨시 JPA 사용 <br>
-5-5. 엔티티 공통 필드 상속하여 사용 (createdAt, updatedAt)
